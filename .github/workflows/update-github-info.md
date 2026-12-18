@@ -21,7 +21,7 @@ network:
 model-routing: false
 engine:
    id: copilot
-   model: gpt-5.6-luna-free-auto
+   model: gpt-4o
 ---
 
 # Update Mona's GitHub Info website
