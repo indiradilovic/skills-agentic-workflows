@@ -21,7 +21,6 @@ network:
 model-routing: false
 engine:
    id: copilot
-   copilot-sdk: true
    model: gpt-5.6-luna-free-auto
 ---
 
