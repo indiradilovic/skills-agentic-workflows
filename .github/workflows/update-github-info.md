@@ -13,6 +13,7 @@ safe-outputs:
 tools:
   edit:
   web-fetch:
+  bash: true
 network:
   allowed:
     - github.com
