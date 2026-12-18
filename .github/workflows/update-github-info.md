@@ -22,6 +22,7 @@ model-routing: false
 engine:
    id: copilot
    copilot-sdk: true
+   model: gpt-4o
 ---
 
 # Update Mona's GitHub Info website
